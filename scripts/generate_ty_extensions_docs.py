@@ -11,7 +11,7 @@ from itertools import pairwise
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-STUB_FILE = ROOT / "ruff/crates/ty_vendored/ty_extensions/__init__.pyi"
+STUB_FILE = ROOT / "ruff-blender/crates/ty_vendored/ty_extensions/__init__.pyi"
 OUTPUT = ROOT / "docs/reference/ty-extensions.md"
 
 
